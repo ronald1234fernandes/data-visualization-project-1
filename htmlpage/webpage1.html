@@ -1,0 +1,33 @@
+<html>
+<head>
+		<script src="https://cdnjs.com/libraries/Chart.js"></script>
+</head>
+<body>
+
+	<h1>Hello World</h1>
+<canvas id="mychart" height="200" width="400"></canvas>
+<script>
+		const cts=document.getElementByid('mychart')
+
+		const mychat=new Chart( ctx,{
+				type : 'bar',
+				data : {
+						lables : ['maths','science','history'],
+						datasets: [{
+						label:'marks';
+						data : [54,56,85],
+						borderWidth: 1
+						}]
+					},
+					options:{
+							scales: {
+									y:{
+										beginAtZero:t true
+									}
+							}
+						}
+			});
+</scritp>
+
+</body>
+</html>
